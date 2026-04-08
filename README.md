@@ -1,5 +1,5 @@
 # CPSC 335 / 481 - Week 11 Project
-** Data-Structure-Powered Event Scheduler**
+**Data-Structure-Powered Event Scheduler**
 
 ## Overview
 This week's in-class session is replaced with a hands-on Python project alligned with Heaps, Hash Tables, and Balanced Trees  
